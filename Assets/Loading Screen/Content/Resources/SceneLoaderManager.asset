@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7decf71d60cb2fe438b4d9a0a160a517, type: 3}
+  m_Name: SceneLoaderManager
+  m_EditorClassIdentifier: 
+  List:
+    array:
+    - SceneName: modear
+      DisplayName: AR Kubus dan balok
+      Description: file gambar bisa download di Bit.ly/kartuARcavemath
+      SkipType: 0
+      LoadingType: 1
+      FakeLoadingTime: 8
+      Backgrounds:
+      - {fileID: 21300000, guid: 54f42de1f4b58fc4198952a0a8a2df83, type: 3}
+      - {fileID: 21300000, guid: 17de0b4018b41b345806a9af33c56647, type: 3}
+      - {fileID: 21300000, guid: fb239217b49885d4bbd5d12e66e7c9e2, type: 3}
+    - SceneName: main menu
+      DisplayName: Cave Math
+      Description: 
+      SkipType: 0
+      LoadingType: 1
+      FakeLoadingTime: 7.7
+      Backgrounds:
+      - {fileID: 21300000, guid: fb239217b49885d4bbd5d12e66e7c9e2, type: 3}
+      - {fileID: 21300000, guid: 17de0b4018b41b345806a9af33c56647, type: 3}
+      - {fileID: 21300000, guid: 54f42de1f4b58fc4198952a0a8a2df83, type: 3}
+  TipList:
+    array:
+    - Bermainlah game secukupnya
+    - Bermainlah dengan enjoy
+    - Belajar matematika itu asik
